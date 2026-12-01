@@ -55,6 +55,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
