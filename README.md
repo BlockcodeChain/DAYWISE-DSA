@@ -9,6 +9,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0001-two-sum](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
@@ -55,6 +56,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
 | [0263-ugly-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
@@ -75,6 +77,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1672-richest-customer-wealth) |
 ## Combinatorics
 |  |
