@@ -10,6 +10,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
+| [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
@@ -42,6 +43,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
 ## String
@@ -73,6 +75,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 ## Matrix
 |  |
