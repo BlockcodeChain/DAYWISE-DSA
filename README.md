@@ -29,6 +29,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0001-two-sum](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -52,6 +53,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | ------- |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
 | [1108-defanging-an-ip-address](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1108-defanging-an-ip-address) |
+| [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -108,4 +110,8 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
+## Counting
+|  |
+| ------- |
+| [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
 <!---LeetCode Topics End-->
