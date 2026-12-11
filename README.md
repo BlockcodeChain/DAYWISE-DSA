@@ -14,6 +14,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
@@ -48,6 +49,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 ## String
@@ -65,6 +67,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | ------- |
 | [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
