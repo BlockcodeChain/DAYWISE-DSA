@@ -50,6 +50,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
@@ -57,6 +58,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1108-defanging-an-ip-address) |
 | [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## Dynamic Programming
