@@ -16,6 +16,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0136-single-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0724-find-pivot-index) |
@@ -48,6 +49,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 ## String
 |  |
 | ------- |
@@ -70,12 +72,14 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -114,4 +118,12 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
