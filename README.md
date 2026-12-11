@@ -41,6 +41,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -68,6 +69,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
@@ -100,6 +102,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
