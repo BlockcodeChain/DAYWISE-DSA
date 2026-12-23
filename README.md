@@ -21,6 +21,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0485-max-consecutive-ones](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0724-find-pivot-index) |
+| [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
 | [1470-shuffle-the-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1672-richest-customer-wealth) |
@@ -55,6 +56,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
+| [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
 ## String
 |  |
 | ------- |
@@ -93,6 +95,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | ------- |
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
+| [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
 ## Matrix
 |  |
 | ------- |
