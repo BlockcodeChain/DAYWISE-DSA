@@ -9,6 +9,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0001-two-sum](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0066-plus-one) |
@@ -54,6 +55,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -72,6 +74,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -149,4 +152,12 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0053-maximum-subarray) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
