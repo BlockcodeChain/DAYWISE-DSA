@@ -29,6 +29,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [1672-richest-customer-wealth](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1929-concatenation-of-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -47,6 +48,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | ------- |
 | [0258-add-digits](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1929-concatenation-of-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,6 +61,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
