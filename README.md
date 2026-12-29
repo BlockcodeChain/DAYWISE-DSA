@@ -25,6 +25,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0724-find-pivot-index](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1672-richest-customer-wealth) |
