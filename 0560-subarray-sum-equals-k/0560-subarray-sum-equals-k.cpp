@@ -2,15 +2,15 @@ class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
         int size=nums.size();
-        int count=0;
+        int cnt=0;
         for(int i=0;i<size;i++){
             int sum=0;
+            
             for(int j=i;j<size;j++){
-                sum+=nums[j];
-                 if(sum==k) count++;
+                sum +=nums[j];
+                if(sum==k)  cnt++;
             }
-           
         }
-        return count;
+        return cnt;
     }
 };
