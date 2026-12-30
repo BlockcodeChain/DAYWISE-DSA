@@ -24,6 +24,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0485-max-consecutive-ones](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0724-find-pivot-index) |
+| [0896-monotonic-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
