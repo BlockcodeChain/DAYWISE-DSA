@@ -16,6 +16,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0283-move-zeroes) |
@@ -37,6 +38,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
@@ -107,6 +109,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0905-sort-array-by-parity) |
 ## Matrix
@@ -142,6 +145,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
 | [1189-maximum-number-of-balloons](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1189-maximum-number-of-balloons) |
 ## Pigeonhole Principle
 |  |
@@ -155,6 +159,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
 ## Stack
 |  |
 | ------- |
@@ -163,4 +168,8 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0042-trapping-rain-water) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
