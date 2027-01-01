@@ -98,6 +98,7 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
@@ -173,4 +174,8 @@ everyday i am solving 8 question mixed of dsa and 5-6 pattern wise question
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0169-majority-element) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/BlockcodeChain/DAYWISE-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
